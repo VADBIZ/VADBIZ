@@ -234,10 +234,10 @@
   "status": "ошибка 404"
  },
  {
-  "name": "Компании без сайта",
+  "name": "audit.vadevit.ru",
   "url": "https://audit.vadevit.ru",
-  "about": "Компании без сайта — VADEVIT Audit",
-  "status": "закрыт от поиска"
+  "about": "",
+  "status": "не отвечает"
  },
  {
   "name": "Авито · VADEVIT",
@@ -256,5 +256,11 @@
   "url": "https://vsb.vadevit.ru",
   "about": "",
   "status": "вход по паролю"
+ },
+ {
+  "name": "Транскрибатор",
+  "url": "https://transcribe.vadevit.ru",
+  "about": "Расшифровка видео и аудио в текст с таймкодами и краткой выжимкой. Онлайн — первый час бесплатно. Или скачайте приложение для Mac и…",
+  "status": "открыт"
  }
 ]
