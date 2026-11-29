@@ -46,15 +46,17 @@
 | [ИИ-ролик со мной](https://iirolik.vadevit.ru) |  | закрыт от поиска |
 | [podfak.vadevit.ru](https://podfak.vadevit.ru) |  | закрыт от поиска |
 | [rilsy.vadevit.ru](https://rilsy.vadevit.ru) |  | ошибка 404 |
-| [Компании без сайта](https://audit.vadevit.ru) | Компании без сайта — VADEVIT Audit | закрыт от поиска |
+| [audit.vadevit.ru](https://audit.vadevit.ru) |  | не отвечает |
 | [Авито · VADEVIT](https://avito.vadevit.ru) | Панель объявлений Авито: статистика, тексты и фото, автозагрузка. | вход по паролю |
 | [noVNC](https://avito-vnc.vadevit.ru) |  | закрыт от поиска |
 | [vsb.vadevit.ru](https://vsb.vadevit.ru) |  | вход по паролю |
+| [Транскрибатор](https://transcribe.vadevit.ru) | Расшифровка видео и аудио в текст с таймкодами и краткой выжимкой. Онлайн — первый час бесплатно. Или скачайте приложение для Mac и… | открыт |
 
 ### Репозитории — свежие сверху
 
 | Репозиторий | Описание | Язык | Обновлён |
 |---|---|---|---|
+| [transcribe](https://github.com/VADBIZ/transcribe) | transcribe.vadevit.ru |  | 29 ноября 2026 |
 | [vsb](https://github.com/VADBIZ/vsb) |  | TypeScript | 25 ноября 2026 |
 | [minimax-h3-workspace](https://github.com/VADBIZ/minimax-h3-workspace) (форк) | Minimax H3 Workspace для Windows и Мака: генерация видео MiniMax H3 без знания ComfyUI | HTML | 2 ноября 2026 |
 | [masteroprosov](https://github.com/VADBIZ/masteroprosov) | МастерОпросов | PHP | 7 августа 2025 |
