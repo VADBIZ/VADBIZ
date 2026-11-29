@@ -14,7 +14,7 @@
  {
   "name": "Подарочные наборы кофе и шоколада Aromanty",
   "url": "https://aromanty.demo.vadevit.ru",
-  "about": "Бразильский кофе свежей обжарки и бельгийский шоколад с грецким орехом в деревянной шкатулке. Три набора: 3000, 5000 и 10000 ₽.…",
+  "about": "Кофе Aromanty свежей обжарки и шоколад с грецким орехом ручной работы в подарочной шкатулке. Три набора: 3000, 5000 и 10000 ₽.…",
   "status": "закрыт от поиска"
  },
  {
@@ -234,10 +234,10 @@
   "status": "ошибка 404"
  },
  {
-  "name": "audit.vadevit.ru",
+  "name": "Компании без сайта",
   "url": "https://audit.vadevit.ru",
-  "about": "",
-  "status": "не отвечает"
+  "about": "Компании без сайта — VADEVIT Audit",
+  "status": "закрыт от поиска"
  },
  {
   "name": "Авито · VADEVIT",
@@ -262,5 +262,23 @@
   "url": "https://transcribe.vadevit.ru",
   "about": "Расшифровка видео и аудио в текст с таймкодами и краткой выжимкой. Онлайн — первый час бесплатно. Или скачайте приложение для Mac и…",
   "status": "открыт"
+ },
+ {
+  "name": "Брутальный гардероб 33",
+  "url": "https://style.vadevit.ru",
+  "about": "",
+  "status": "закрыт от поиска"
+ },
+ {
+  "name": "rashod.vadevit.ru",
+  "url": "https://rashod.vadevit.ru",
+  "about": "",
+  "status": "вход по паролю"
+ },
+ {
+  "name": "money.vadevit.ru",
+  "url": "https://money.vadevit.ru",
+  "about": "",
+  "status": "вход по паролю"
  }
 ]
