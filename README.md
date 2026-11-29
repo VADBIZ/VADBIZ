@@ -56,6 +56,7 @@
 
 | Репозиторий | Описание | Язык | Обновлён |
 |---|---|---|---|
+| [open-math-agents](https://github.com/VADBIZ/open-math-agents) (форк) | Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me) |  | 29 ноября 2026 |
 | [transcribe](https://github.com/VADBIZ/transcribe) | transcribe.vadevit.ru |  | 29 ноября 2026 |
 | [vsb](https://github.com/VADBIZ/vsb) |  | TypeScript | 25 ноября 2026 |
 | [minimax-h3-workspace](https://github.com/VADBIZ/minimax-h3-workspace) (форк) | Minimax H3 Workspace для Windows и Мака: генерация видео MiniMax H3 без знания ComfyUI | HTML | 2 ноября 2026 |
