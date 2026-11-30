@@ -24,6 +24,12 @@
   "status": "закрыт от поиска"
  },
  {
+  "name": "Venus Estetika",
+  "url": "https://venus.demo.vadevit.ru",
+  "about": "Клиника Venus Estetika: пересадка волос FUE и DHI от 150 000 ₽, Regenera Activa, врачебная косметология. Люберцы, улица Лётчика…",
+  "status": "закрыт от поиска"
+ },
+ {
   "name": "LINA RO",
   "url": "https://vikroy.demo.vadevit.ru",
   "about": "Выкройки одежды из ярославской мастерской",
@@ -234,10 +240,10 @@
   "status": "ошибка 404"
  },
  {
-  "name": "Компании без сайта",
+  "name": "audit.vadevit.ru",
   "url": "https://audit.vadevit.ru",
-  "about": "Компании без сайта — VADEVIT Audit",
-  "status": "закрыт от поиска"
+  "about": "",
+  "status": "не отвечает"
  },
  {
   "name": "Авито · VADEVIT",
