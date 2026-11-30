@@ -11,6 +11,7 @@
 | [VADEVIT](https://old.vadevit.ru) | 22 года в IT, около 300 проектов. Сайты на Битриксе и WordPress, Telegram-боты и Mini Apps, ИИ-автоматизация. Ставка от 2 200 ₽/час.… | закрыт от поиска |
 | [Подарочные наборы кофе и шоколада Aromanty](https://aromanty.demo.vadevit.ru) | Кофе Aromanty свежей обжарки и шоколад с грецким орехом ручной работы в подарочной шкатулке. Три набора: 3000, 5000 и 10000 ₽.… | закрыт от поиска |
 | [Aromanty: кофе, шоколад и подарочные наборы](https://shop.aromanty.demo.vadevit.ru) | Aromanty: кофе своей обжарки, бельгийский шоколад ручной работы и подарочные наборы с открыткой. Доставка по Москве и России. | закрыт от поиска |
+| [Venus Estetika](https://venus.demo.vadevit.ru) | Клиника Venus Estetika: пересадка волос FUE и DHI от 150 000 ₽, Regenera Activa, врачебная косметология. Люберцы, улица Лётчика… | закрыт от поиска |
 | [LINA RO](https://vikroy.demo.vadevit.ru) | Выкройки одежды из ярославской мастерской | закрыт от поиска |
 | [Линия](https://shop.vadevit.ru) | Линия: Магазин на Новодмитровской: базовые вещи и обувь, которые мы носим сами. Демо интернет-магазина студии VADEVIT. | закрыт от поиска |
 | [VADEVIT · демо-сайты с приёмом заявок и мини-CRM](https://demo.vadevit.ru) | 29 готовых лендингов под ниши, каждый со своей системой заявок, мини-CRM, аналитикой и редактором контента. | закрыт от поиска |
@@ -46,7 +47,7 @@
 | [ИИ-ролик со мной](https://iirolik.vadevit.ru) |  | закрыт от поиска |
 | [podfak.vadevit.ru](https://podfak.vadevit.ru) |  | закрыт от поиска |
 | [rilsy.vadevit.ru](https://rilsy.vadevit.ru) |  | ошибка 404 |
-| [Компании без сайта](https://audit.vadevit.ru) | Компании без сайта — VADEVIT Audit | закрыт от поиска |
+| [audit.vadevit.ru](https://audit.vadevit.ru) |  | не отвечает |
 | [Авито · VADEVIT](https://avito.vadevit.ru) | Панель объявлений Авито: статистика, тексты и фото, автозагрузка. | вход по паролю |
 | [noVNC](https://avito-vnc.vadevit.ru) |  | закрыт от поиска |
 | [vsb.vadevit.ru](https://vsb.vadevit.ru) |  | вход по паролю |
