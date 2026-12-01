@@ -126,10 +126,10 @@
   "status": "открыт"
  },
  {
-  "name": "Квиз · панель",
+  "name": "quiz.vadevit.ru",
   "url": "https://quiz.vadevit.ru",
   "about": "",
-  "status": "закрыт от поиска"
+  "status": "ошибка 502"
  },
  {
   "name": "Автоведение Threads",
