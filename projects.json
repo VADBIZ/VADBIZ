@@ -240,10 +240,10 @@
   "status": "ошибка 404"
  },
  {
-  "name": "Компании без сайта",
+  "name": "audit.vadevit.ru",
   "url": "https://audit.vadevit.ru",
-  "about": "Компании без сайта — VADEVIT Audit",
-  "status": "закрыт от поиска"
+  "about": "",
+  "status": "не отвечает"
  },
  {
   "name": "Авито · VADEVIT",
@@ -288,9 +288,9 @@
   "status": "вход по паролю"
  },
  {
-  "name": "Монтаж Terra Podcast",
+  "name": "Terra Podcast",
   "url": "https://tarasova.vadevit.ru",
-  "about": "Монтаж Terra Podcast — Анастасия Тарасова",
+  "about": "Terra Podcast — монтаж",
   "status": "закрыт от поиска"
  }
 ]
