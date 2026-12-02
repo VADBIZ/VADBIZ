@@ -26,7 +26,7 @@
  {
   "name": "Venus Estetika",
   "url": "https://venus.demo.vadevit.ru",
-  "about": "Клиника Venus Estetika: пересадка волос FUE и DHI от 150 000 ₽, Regenera Activa, врачебная косметология. Люберцы, улица Лётчика…",
+  "about": "Пересадка волос FUE и DHI от 150 000 ₽, Regenera Activa и врачебная косметология. Люберцы, улица Лётчика Ларюшина, 4 к2, рядом с Жулебино.",
   "status": "закрыт от поиска"
  },
  {
@@ -286,5 +286,11 @@
   "url": "https://money.vadevit.ru",
   "about": "",
   "status": "вход по паролю"
+ },
+ {
+  "name": "Монтаж Terra Podcast",
+  "url": "https://tarasova.vadevit.ru",
+  "about": "Монтаж Terra Podcast — Анастасия Тарасова",
+  "status": "закрыт от поиска"
  }
 ]
