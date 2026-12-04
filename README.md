@@ -47,7 +47,7 @@
 | [ИИ-ролик со мной](https://iirolik.vadevit.ru) |  | закрыт от поиска |
 | [podfak.vadevit.ru](https://podfak.vadevit.ru) |  | закрыт от поиска |
 | [rilsy.vadevit.ru](https://rilsy.vadevit.ru) |  | ошибка 404 |
-| [Компании без сайта](https://audit.vadevit.ru) | Компании без сайта — VADEVIT Audit | закрыт от поиска |
+| [audit.vadevit.ru](https://audit.vadevit.ru) |  | не отвечает |
 | [Авито · VADEVIT](https://avito.vadevit.ru) | Панель объявлений Авито: статистика, тексты и фото, автозагрузка. | вход по паролю |
 | [noVNC](https://avito-vnc.vadevit.ru) |  | закрыт от поиска |
 | [vsb.vadevit.ru](https://vsb.vadevit.ru) |  | вход по паролю |
