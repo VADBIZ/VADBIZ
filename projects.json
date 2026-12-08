@@ -252,10 +252,10 @@
   "status": "ошибка 404"
  },
  {
-  "name": "audit.vadevit.ru",
+  "name": "Компании без сайта",
   "url": "https://audit.vadevit.ru",
-  "about": "",
-  "status": "не отвечает"
+  "about": "Компании без сайта — VADEVIT Audit",
+  "status": "закрыт от поиска"
  },
  {
   "name": "Авито · VADEVIT",
