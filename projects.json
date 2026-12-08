@@ -24,6 +24,18 @@
   "status": "закрыт от поиска"
  },
  {
+  "name": "Вход",
+  "url": "https://lk.vadevit.ru",
+  "about": "Вход — Автоблог",
+  "status": "вход по паролю"
+ },
+ {
+  "name": "Вход",
+  "url": "https://lk-venus.vadevit.ru",
+  "about": "Вход — Автоблог",
+  "status": "вход по паролю"
+ },
+ {
   "name": "Клиника Venus Estetika в Люберцах",
   "url": "https://venus.demo.vadevit.ru",
   "about": "Клиника эстетической медицины у м. Котельники: ботокс, биоревитализация, лазерная эпиляция, дерматология, лечение выпадения и пересадка…",
@@ -240,10 +252,10 @@
   "status": "ошибка 404"
  },
  {
-  "name": "Компании без сайта",
+  "name": "audit.vadevit.ru",
   "url": "https://audit.vadevit.ru",
-  "about": "Компании без сайта — VADEVIT Audit",
-  "status": "закрыт от поиска"
+  "about": "",
+  "status": "не отвечает"
  },
  {
   "name": "Авито · VADEVIT",
