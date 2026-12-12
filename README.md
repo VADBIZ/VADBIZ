@@ -61,6 +61,7 @@
 | [money.vadevit.ru](https://money.vadevit.ru) |  | вход по паролю |
 | [Terra Podcast](https://tarasova.vadevit.ru) | Terra Podcast — монтаж | закрыт от поиска |
 | [cartoon.vadevit.ru](https://cartoon.vadevit.ru) |  | вход по паролю |
+| [team.vadevit.ru](https://team.vadevit.ru) |  | вход по паролю |
 
 ### Репозитории — свежие сверху
 
