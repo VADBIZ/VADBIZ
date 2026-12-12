@@ -322,5 +322,11 @@
   "url": "https://cartoon.vadevit.ru",
   "about": "",
   "status": "вход по паролю"
+ },
+ {
+  "name": "team.vadevit.ru",
+  "url": "https://team.vadevit.ru",
+  "about": "",
+  "status": "вход по паролю"
  }
 ]
