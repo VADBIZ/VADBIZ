@@ -62,6 +62,7 @@
 | [Terra Podcast](https://tarasova.vadevit.ru) | Terra Podcast — монтаж | закрыт от поиска |
 | [cartoon.vadevit.ru](https://cartoon.vadevit.ru) |  | вход по паролю |
 | [Офис агентов · VADEVIT](https://team.vadevit.ru) |  | закрыт от поиска |
+| [Свидания МСК · Афиша](https://dates.vadevit.ru) |  | открыт |
 
 ### Репозитории — свежие сверху
 
