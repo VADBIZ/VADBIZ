@@ -364,5 +364,11 @@
   "url": "https://transfer.vadevit.ru",
   "about": "",
   "status": "закрыт от поиска"
+ },
+ {
+  "name": "TG Client · VADEVIT",
+  "url": "https://tgclient.vadevit.ru",
+  "about": "",
+  "status": "вход по паролю"
  }
 ]
