@@ -68,6 +68,7 @@
 | [МЕГА](https://mega93.demo.vadevit.ru) | МЕГА — стройтовары и хозтовары оптом на юге России | закрыт от поиска |
 | [Ювелирный магазин](https://snezhkov.ru) | Ювелирный магазин — SNEZHKOV | закрыт от поиска |
 | [Перенос данных · VADEVIT](https://transfer.vadevit.ru) |  | закрыт от поиска |
+| [TG Client · VADEVIT](https://tgclient.vadevit.ru) |  | вход по паролю |
 
 ### Репозитории — свежие сверху
 
