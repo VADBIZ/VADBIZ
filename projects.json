@@ -150,10 +150,10 @@
   "status": "открыт"
  },
  {
-  "name": "quiz.vadevit.ru",
+  "name": "Квиз · панель",
   "url": "https://quiz.vadevit.ru",
   "about": "",
-  "status": "ошибка 502"
+  "status": "закрыт от поиска"
  },
  {
   "name": "Автоведение Threads",
@@ -357,6 +357,12 @@
   "name": "Ювелирный магазин",
   "url": "https://snezhkov.ru",
   "about": "Ювелирный магазин — SNEZHKOV",
+  "status": "закрыт от поиска"
+ },
+ {
+  "name": "Перенос данных · VADEVIT",
+  "url": "https://transfer.vadevit.ru",
+  "about": "",
   "status": "закрыт от поиска"
  }
 ]
